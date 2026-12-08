@@ -1,0 +1,6 @@
+{
+  "name": "mini-online-test-app-mern",
+  "private": true,
+  "scripts": {"dev": "concurrently \"npm:dev --prefix backend\" \"npm:dev --prefix frontend\"", "build": "npm run build --prefix frontend", "start": "npm start --prefix backend", "seed": "npm run seed --prefix backend"},
+  "devDependencies": {"concurrently": "^9.1.2"}
+}
